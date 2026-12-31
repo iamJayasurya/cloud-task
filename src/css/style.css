@@ -1,0 +1,41 @@
+body{
+  margin:0;
+  padding: 0;
+}
+.heroSwiper .swiper-pagination-bullet {
+  background: white;
+  opacity: 0.6;
+}
+
+.heroSwiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  background: #2563eb;
+}
+
+.heroSwiper .swiper-button-next,
+.heroSwiper .swiper-button-prev {
+  color: white;
+}
+
+.heroSwiper .swiper-button-next::after,
+.heroSwiper .swiper-button-prev::after {
+  font-size: 22px;
+}
+
+.heroSwiper .swiper-pagination {
+  bottom: 25px !important;
+}
+
+.marquee{
+
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee{
+  from{
+    transform: translatex(0%);
+  }
+  to{
+    transform: translateX(50%);
+  }
+}

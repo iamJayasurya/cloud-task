@@ -1,0 +1,487 @@
+.section {
+  width: 100%;
+  overflow-x: clip;
+  padding: 56px 0 60px;
+  background: #ffffff;
+  color: #141414;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* Header & Category Pills */
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #5c5c5a;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: #111111;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.filterButton {
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid #dfdfdc;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #262624;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.filterButton span {
+  color: #70706c;
+  font-weight: 400;
+}
+
+.filterButton:hover {
+  border-color: #111111;
+  color: #111111;
+}
+
+.activeFilter {
+  border-color: #111111;
+  background: #111111;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.activeFilter span {
+  color: #d4d4d0;
+}
+
+.activeFilter:hover {
+  border-color: #262624;
+  background: #262624;
+  color: #ffffff;
+}
+
+/* Chrome Clothing Rail & Swiper */
+.railArea {
+  position: relative;
+  padding-top: 13px;
+}
+
+.chromeRod {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.rodBar {
+  flex: 1;
+  height: 13px;
+  background: linear-gradient(
+    180deg,
+    #d6dbe2 0%,
+    #ffffff 28%,
+    #e5e8ed 52%,
+    #b7bec8 86%,
+    #9ca3af 100%
+  );
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.rodCapLeft,
+.rodCapRight {
+  width: 9px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #5d636d 0%, #7d838d 50%, #5b616a 100%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+.swiperFrame {
+  padding: 0 10px;
+  background: #ffffff;
+}
+
+.swiper {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 6px;
+}
+
+.slide {
+  display: flex;
+  justify-content: center;
+}
+
+/* Swiper Navigation Buttons */
+.navButton {
+  position: absolute;
+  top: 118px;
+  z-index: 15;
+  display: flex;
+  width: 36px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #dfdfdc;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #141414;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition:
+    opacity 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.navButton:hover:not(:disabled) {
+  border-color: #141414;
+  transform: scale(1.05);
+}
+
+.navButton:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.navButton svg {
+  width: 15px;
+  height: 15px;
+}
+
+.navPrev {
+  left: -18px;
+}
+
+.navNext {
+  right: -18px;
+}
+
+/* Hanging Product Item */
+.product {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 4px 6px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: center;
+}
+
+.imageFrame {
+  display: flex;
+  width: 100%;
+  height: 214px;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  transition: transform 280ms ease;
+}
+
+.product:hover .imageFrame {
+  transform: translateY(-3px);
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: top center;
+  mix-blend-mode: multiply;
+}
+
+.shirtAsset {
+  transform: scale(1.26) translateY(-10%);
+  transform-origin: top center;
+}
+
+.productName {
+  display: block;
+  width: 100%;
+  max-width: 174px;
+  overflow: hidden;
+  margin-top: 8px;
+  color: #171717;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.productPrice {
+  margin-top: 2px;
+  color: #6b6b68;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.product:focus-visible,
+.filterButton:focus-visible,
+.liftButton:focus-visible,
+.navButton:focus-visible {
+  outline: 2px solid #141414;
+  outline-offset: 2px;
+}
+
+/* Bottom Selected Product Bar */
+.selectedBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 28px;
+  padding: 16px 22px;
+  border: 1px solid #ebeae7;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.selectedProductInfo {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 18px;
+}
+
+.selectedImage {
+  width: 62px;
+  height: 76px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #ecece9;
+}
+
+.selectedProductImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.selectedCopy {
+  min-width: 0;
+}
+
+.selectedMeta {
+  margin: 0 0 3px;
+  color: #777777;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.selectedName {
+  overflow: hidden;
+  margin: 0;
+  color: #141414;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selectedPrice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0 0;
+  color: #c98a3e;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.selectedPrice del {
+  color: #8c8c8a;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.liftButton {
+  display: inline-flex;
+  height: 42px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 6px;
+  background: #111111;
+  color: #ffffff;
+  font-family: var(--font-manrope), Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+.liftButton:hover {
+  background: #2a2a28;
+}
+
+.liftButton svg {
+  width: 14px;
+  height: 14px;
+}
+
+.liveMessage {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+/* Laptop / Tablet */
+@media (max-width: 1050px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 32px;
+  }
+
+  .filters {
+    justify-content: flex-start;
+  }
+
+  .navPrev {
+    left: -10px;
+  }
+
+  .navNext {
+    right: -10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .section {
+    padding: 40px 0 44px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .filters {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .filterButton {
+    flex-shrink: 0;
+    height: 34px;
+    padding: 0 12px;
+    font-size: 11.5px;
+  }
+
+  .imageFrame {
+    height: 185px;
+  }
+
+  .navButton {
+    top: 96px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .navPrev {
+    left: -6px;
+  }
+
+  .navNext {
+    right: -6px;
+  }
+
+  .selectedBar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-top: 22px;
+    padding: 14px;
+  }
+
+  .selectedImage {
+    width: 54px;
+    height: 66px;
+  }
+
+  .selectedName {
+    font-size: 16px;
+  }
+
+  .liftButton {
+    width: 100%;
+  }
+}
