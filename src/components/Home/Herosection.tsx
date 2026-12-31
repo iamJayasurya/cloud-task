@@ -88,11 +88,9 @@ export default function HeroSection() {
                     className="absolute inset-0 h-full w-full object-cover object-[center_10%]"
                   />
 
-                  {/* Subtle gradient overlay so left typography reads crisply */}
                   <div className="absolute inset-0 bg-gradient-to-r from-black/68 via-black/42 to-black/15 sm:from-black/48 sm:via-black/18 sm:to-transparent" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/22 via-transparent to-black/10" />
 
-                  {/* Content */}
                   <div className="relative z-10 w-full px-6 pb-10 pt-8 sm:px-12 lg:px-14">
                     <div className="max-w-[440px]">
                       <span className="block text-[11px] font-medium uppercase tracking-[0.1em] text-white/90 sm:text-[12px]">
@@ -147,7 +145,6 @@ export default function HeroSection() {
             ))}
           </Swiper>
 
-          {/* Right-side floating white circular Next arrow matching reference */}
           <button
             type="button"
             onClick={() => swiperRef.current?.slideNext()}

@@ -256,7 +256,7 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
       onMouseLeave={() => setIsHovered(false)}
     >
       <div className="mx-auto w-full max-w-[1360px] px-4 sm:px-8 lg:px-6 xl:px-12">
-        {/* Header Row */}
+    
         <div className="mb-8 flex items-center justify-between gap-4 sm:mb-10 lg:mb-12">
           <h2
             style={{ fontFamily: "var(--font-manrope), Arial, sans-serif" }}
@@ -265,7 +265,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
             {heading}
           </h2>
 
-          {/* Top-right circular navigation buttons */}
           <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
             <button
               type="button"
@@ -310,7 +309,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
           </div>
         </div>
 
-        {/* Coverflow Stage */}
         <div
           className="relative mx-auto flex h-[390px] w-full select-none items-center justify-center overflow-x-clip overflow-y-visible sm:h-[445px] md:h-[465px] lg:h-[440px] xl:h-[545px]"
           onPointerDown={handlePointerDown}
@@ -374,7 +372,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                     : "bg-[#d8d7d5] shadow-[0_16px_36px_-14px_rgba(0,0,0,0.18)]"
                 }`}
               >
-                {/* Reel Portrait Image */}
                 <img
                   src={reel.thumbnailUrl}
                   alt={reel.title}
@@ -394,7 +391,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   }`}
                 />
 
-                {/* Soft frosted veil matching each card position in reference */}
                 {offset === -2 && (
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#f3f3f1]/55 via-[#ecece9]/35 to-[#6d6f6d]/48" />
                 )}
@@ -408,7 +404,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#5c5856]/38 via-[#665b53]/42 to-[#9a5c28]/58" />
                 )}
 
-                {/* Top gradient scrim */}
                 <div
                   className={`pointer-events-none absolute inset-x-0 top-0 bg-gradient-to-b ${
                     isActive
@@ -419,7 +414,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   }`}
                 />
 
-                {/* Bottom gradient scrim for legible white text */}
                 <div
                   className={`pointer-events-none absolute inset-x-0 bottom-0 ${
                     isActive
@@ -432,7 +426,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   }`}
                 />
 
-                {/* Top metadata: Reel label and duration */}
                 {!isAccentCard && (
                   <div
                     className={`absolute inset-x-0 top-0 flex items-center justify-between px-3.5 pt-3 font-medium tracking-[0.01em] text-white/95 ${
@@ -446,7 +439,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   </div>
                 )}
 
-                {/* Centered Play Button (active card only) */}
                 {isActive && (
                   <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
                     <div className="flex h-[50px] w-[50px] items-center justify-center rounded-full bg-white text-[#141414] shadow-[0_8px_24px_rgba(0,0,0,0.28)] transition-transform duration-300 group-hover:scale-105 sm:h-[54px] sm:w-[54px]">
@@ -457,7 +449,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                   </div>
                 )}
 
-                {/* Bottom Card Text */}
                 <div
                   className={`absolute inset-x-0 bottom-0 text-left text-white ${
                     isActive ? "px-4 pb-4" : isAccentCard ? "px-3 pb-3" : "px-3.5 pb-3.5"
@@ -500,7 +491,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
                     {reel.location}
                   </p>
 
-                  {/* Progress bar on far-right accent card or while autoplaying active card */}
                   {(isAccentCard || (isActive && isAutoPlaying)) && (
                     <div className="mt-2.5 h-[4px] w-full overflow-hidden rounded-full bg-white/30">
                       <div
@@ -515,7 +505,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
           })}
         </div>
 
-        {/* Mobile dot navigation */}
         <div className="mt-3 flex items-center justify-center gap-1.5 sm:hidden">
           {reels.map((reel, idx) => (
             <button
@@ -533,8 +522,6 @@ export const FitInMotion: React.FC<FitInMotionProps> = ({
           ))}
         </div>
       </div>
-
-      {/* Lightbox Modal when clicking the active center card */}
       {activeModalReel && popupIndex !== null && (
         <div
           role="dialog"

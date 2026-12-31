@@ -52,7 +52,6 @@ export default function SplitSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
-          {/* LEFT SIDE - STATIC CARDS */}
           <div>
 
             <span className="text-blue-600 text-sm font-semibold uppercase tracking-widest">
@@ -67,8 +66,6 @@ export default function SplitSection() {
               We believe great work starts with understanding
               people, sharing ideas and building something useful.
             </p>
-
-            {/* Static Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-10">
 
               {features.map((item, index) => (
@@ -94,8 +91,6 @@ export default function SplitSection() {
 
             </div>
           </div>
-
-          {/* RIGHT SIDE - CAROUSEL */}
           <div className="relative">
 
             <Swiper

@@ -179,7 +179,6 @@ export default function CollectionRail() {
   return (
     <section className={styles.section} aria-labelledby="collection-title">
       <div className={styles.container}>
-        {/* Header + Filter Pills */}
         <header className={styles.header}>
           <div>
             <p className={styles.eyebrow}>
@@ -229,16 +228,13 @@ export default function CollectionRail() {
           </div>
         </header>
 
-        {/* Metallic Clothing Rail + Responsive Swiper */}
         <div className={styles.railArea}>
-          {/* Chrome rod with slate end caps */}
           <div className={styles.chromeRod} aria-hidden="true">
             <span className={styles.rodCapLeft} />
             <span className={styles.rodBar} />
             <span className={styles.rodCapRight} />
           </div>
 
-          {/* Swiper navigation buttons */}
           <button
             type="button"
             className={`${styles.navButton} ${styles.navPrev} rail-swiper-prev`}
@@ -323,8 +319,6 @@ export default function CollectionRail() {
             </Swiper>
           </div>
         </div>
-
-        {/* Bottom Selected Product Bar */}
         <div className={styles.selectedBar}>
           <div className={styles.selectedProductInfo}>
             <div className={styles.selectedImage}>

@@ -51,7 +51,6 @@ const moods = [
 export default function CardComponent() {
   return (
     <section className="bg-white">
-      {/* Top Announcement Marquee */}
       <div className="marquee bg-[#141414] py-3 text-[#D8B98C]">
         <div className="marquee-track flex min-w-max">
           {[0, 1].map((copy) => (
@@ -75,7 +74,7 @@ export default function CardComponent() {
       </div>
 
       <div className="mx-auto w-full max-w-[1320px] px-4 pb-12 pt-6 sm:px-8 sm:pb-16 sm:pt-8 lg:px-12">
-        {/* Promo Strip */}
+       
         <a
           href="#collection-title"
           className="flex flex-wrap items-center justify-between gap-3 rounded-[10px] border border-[#e6e4de] bg-[#f6f5f2] px-5 py-4 transition-colors hover:bg-[#efede8] sm:px-7 sm:py-5"
@@ -106,9 +105,8 @@ export default function CardComponent() {
           </span>
         </a>
 
-        {/* Two Editorial Promo Cards */}
         <div className="mt-5 grid grid-cols-1 gap-4 sm:mt-6 md:grid-cols-2 md:gap-5">
-          {/* Left Card: Polos for Every Occasion */}
+        
           <a
             href="#collection-title"
             className="group relative flex min-h-[210px] items-center overflow-hidden rounded-[10px] bg-[#f8f8f6] sm:min-h-[245px] lg:min-h-[270px]"
@@ -138,7 +136,6 @@ export default function CardComponent() {
             </span>
           </a>
 
-          {/* Right Card: Heavy Hoodie Edit */}
           <a
             href="#collection-title"
             className="group relative flex min-h-[210px] items-center overflow-hidden rounded-[10px] bg-[#f0f0ed] sm:min-h-[245px] lg:min-h-[270px]"
@@ -165,7 +162,6 @@ export default function CardComponent() {
           </a>
         </div>
 
-        {/* Six Moods. Modern Menswear */}
         <div className="mt-12 sm:mt-14 lg:mt-16">
           <div className="flex flex-col justify-between gap-2 md:flex-row md:items-end">
             <div>
