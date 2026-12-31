@@ -91,13 +91,14 @@ export default function PickADrop({
 
   return (
     <section id="pick-a-drop" className="w-full bg-white py-10 sm:py-14 lg:py-16">
-      <div className="mx-auto max-w-[90%] px-4 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
         <div className="mb-6 flex flex-col gap-2 sm:mb-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#777]">
               {eyebrow}
             </p>
-            <h2 className="mt-1 font-[var(--font-oswald)] text-[26px] font-bold tracking-[-0.02em] text-[#141414] sm:text-[32px]">
+            <h2   style={{ fontFamily: "var(--font-manrope), Arial, sans-serif" }}
+              className="mt-1 text-[26px] font-bold leading-tight tracking-[-0.025em] text-[#111111] sm:text-[32px]">
               {title}
             </h2>
           </div>
